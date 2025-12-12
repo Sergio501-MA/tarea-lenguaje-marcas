@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Multimedia</title>
+    <link rel="stylesheet" href="../estilos/5estilos.css">
+    <style>
+    /* SOLO para esta página */
+    #centro {
+        height: 600px;         /* el alto que tú quieras */
+        overflow-y: auto;      /* barra vertical */
+        overflow-x: hidden;    /* oculta barra horizontal */
+        background: white;     /* opcional */
+        padding: 10px;         /* opcional */
+    }
+
+    /* IMPORTANTE: el <pre> debe permitir el salto de línea */
+    pre.codigo-css {
+        white-space: pre-wrap;   /* ajusta el texto */
+        word-wrap: break-word;
+    }
+</style>
+</head>
+<body>
+<div id="contenedor">
+
+    <header id="superior">
+        <h1>Tarea: Utilización de los Lenguajes de Marcas en Entornos Web</h1>
+        <div id="tira-colores">
+            <div class="color c1"></div>
+            <div class="color c2"></div>
+            <div class="color c3"></div>
+            <div class="color c4"></div>
+            <div class="color c5"></div>
+        </div>
+    </header>
+
+    <div id="zona-central">
+        <nav id="izquierda">
+            <h3>Menú:</h3>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="2galeria.html">Fotogalería</a></li>
+                <li><a href="3reservahotel.html">Reserva hotel</a></li>
+                <li><a href="4multimedia.html">Música y vídeos</a></li>
+                <li><a href="5estilos.html">Estilos</a></li>
+            </ul>
+        </nav>
+        
+        <main id="centro">
+            <pre class="codigo-css">
+            /* ===============================
+   RESETEO BÁSICO
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #8c8c8c; /* Fondo general */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===============================
+   CONTENEDOR GENERAL
+================================ */
+#contenedor {
+    width: 90%;
+    max-width: 1300px;
+    margin: 20px auto;
+    background: rgb(167, 168, 165);
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+/* ===============================
+   CABECERA SUPERIOR
+================================ */
+#superior {
+    text-align: center;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #444;
+    background: rgb(167, 168, 165);
+    padding-bottom: 10px;
+}
+
+#tira-colores {
+    display: flex;
+    width: 100%;
+    height: 60px;
+}
+
+.c1 { flex: 1; background: #ff6666; }   /* rojo suave */
+.c2 { flex: 1; background: #99ccff; }   /* azul claro */
+.c3 { flex: 1; background: #ffff66; }   /* amarillo */
+.c4 { flex: 1; background: #99ff66; }   /* verde claro */
+.c5 { flex: 1; background: #ff66cc; }   /* rosa/fucsia */
+
+#superior h1 {
+    background: #ffff99;
+    padding: 10px;
+    border: 2px solid #888;
+    border-radius: 5px;
+    margin: 10px auto;
+    width: 95%;
+    font-size: 24px;
+}
+
+/* ===============================
+   ZONA CENTRAL (3 columnas)
+================================ */
+#zona-central {
+    display: flex;
+    width: 100%;
+    min-height: 600px;
+}
+
+/* ===============================
+   MENÚ IZQUIERDO
+================================ */
+#izquierda {
+    width: 20%;
+    background: rgb(236, 234, 234);
+    border-right: 2px solid #ccc;
+    padding: 15px;
+    padding-right: 25px;
+}
+
+#izquierda h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#izquierda ul {
+    list-style: none;
+}
+
+#izquierda li {
+    margin-bottom: 8px;
+}
+
+#izquierda a {
+    text-decoration: underline;
+    color: #0000cc;
+    font-style: italic;
+}
+
+#izquierda a:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   CENTRO (Contenido)
+================================ */
+#centro {
+    width: 60%;
+    background: rgb(236, 234, 234);
+    border-left: 2px solid #ccc;
+    border-right: 2px solid #ccc;
+    padding: 20px;
+    font-style: italic;
+}
+
+#centro h2 {
+    text-align: center;
+    background: #b30000;
+    color: white;
+    padding: 8px 0;
+    margin-bottom: 15px;
+    font-size: 22px;
+    border-radius: 5px;
+}
+
+#centro p {
+    line-height: 1.5;
+}
+
+/* ===============================
+   DERECHA (iconos)
+================================ */
+#derecha {
+    width: 20%;
+    max-height: 600px;
+    background: rgb(236, 234, 234);
+    padding: 15px;
+    text-align: center;
+    overflow: auto;
+}
+
+#derecha img {
+    width: 80%;
+    height: auto;
+    max-height: 110px;
+    margin: 10px auto;
+    display: block;
+    border: 1px solid #ccc;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* ===============================
+   PIE DE PÁGINA
+================================ */
+#pie {
+    background: rgb(236, 234, 234);
+    padding: 10px;
+    border-top: 2px solid #aaa;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* ===============================
+   IMÁGENES EN EL CONTENIDO
+================================ */
+.imagen-izquierda {
+    display: block;
+    width: 180px;
+    height: auto;
+    margin: 10px 20px 10px 0;
+}
+
+.experiencia {
+    overflow: auto;
+    margin-top: 60px;
+}
+
+.imagen-derecha {
+    float: right;
+    width: 160px;
+    height: auto;
+    margin: 10px 100px 10px 20px;
+}
+
+/* ===============================
+   GALERÍA
+================================ */
+table.galeria {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: center;
+}
+
+table.galeria td {
+    padding: 10px;
+}
+
+table.galeria img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+table.galeria p {
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+/* ===============================
+   FORMULARIO DE RESERVA
+================================ */
+.form-central {
+    display: block;
+    width: 60%;
+    margin: 0 auto;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.form-central input,
+.form-central select,
+.form-central textarea,
+.form-central button {
+    margin-top: 4px;
+}
+
+/* ===============================
+   MULTIMEDIA / ENLACES
+================================ */
+.enlaces-multimedia {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.enlaces-multimedia .columna {
+    width: 28%;
+    font-size: 13px;
+}
+
+.enlaces-multimedia h4 {
+    margin-bottom: 5px;
+}
+
+.enlaces-multimedia ol {
+    margin-left: 20px;
+}
+
+.subtitulo-centro {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.fila-audio,
+.fila-video {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.audio-item,
+.video-item {
+    width: 32%;
+    text-align: center;
+    font-size: 13px;
+}
+
+.audio-item audio,
+.video-item video {
+    width: 100%;
+}
+
+/* ===============================
+   ESTILOS ESPECÍFICOS POR PÁGINA
+================================ */
+/* Ejemplo: página de presentación */
+.presentacion #centro h2 {
+    background: #b3e6ff;
+    color: #004466;
+}
+
+/* Ejemplo: página de contacto */
+.contacto .form-central {
+    background: #fff2cc;
+}
+
+/* ===============================
+   ESTILOS BLOQUE AMARILLO CÓDIGO CSS   
+================================ */
+.codigo-css{
+    background: yellow;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    white-space: pre;      
+}
+...
+            </pre>
+        </main>
+
+
+        <aside id="derecha">
+            <a href="https://educacionadistancia.juntadeandalucia.es/formacionprofesional/login/index.php?loginredirect=1" target="_blank">
+                <img src="../iconos/acceso.png" alt="FP Semipresencial">
+            </a>
+            <a href="https://www.iesportada.org" target="_blank">
+                <img src="../iconos/logoportada.png" alt="IES Portada Alta">
+            </a>
+            <a href="https://seneca.juntadeandalucia.es/seneca/jsp/portalpasen/" target="_blank">
+                <img src="../iconos/pasen.png" alt="Pasen">
+            </a>
+            <a href="https://www.bing.com" target="_blank">
+                <img src="../iconos/bing.png" alt="Bing">
+            </a>
+            <a href="https://www.diariosur.es" target="_blank">
+                <img src="../iconos/sur.png" alt="Diario Sur">
+            </a>
+        </aside>
+    </div>
+
+    <footer id="pie">
+    <p>
+        <em>
+        Dirección: C/Heroes de Sostoa, nº 110<br>
+        Localidad:29002 Málaga (Málaga)<br>
+        Tel:678743879</em>
+    </p>
+    </footer>
+</div>
+</body>
+</html>
